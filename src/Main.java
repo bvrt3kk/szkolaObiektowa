@@ -10,5 +10,9 @@ public class Main {
         System.out.println(uczen);
         System.out.println(uczen2);
         System.out.println("Liczba uczniów: " + Uczen.getLiczbaUczniow());
+        Nauczyciel nauczycielMatematyki = new Nauczyciel("Eustachy", 72, "matematyka");
+        System.out.println(nauczycielMatematyki);
+        nauczycielMatematyki.wykonajDyzur();
+        uczen2.wykonajDyzur(); // polimorfizm
     }
 }

@@ -1,4 +1,4 @@
-public class Uczen extends Osoba {
+public class Uczen extends Osoba implements Dyzurny{
     // Uczen jest klasa potomna klasy bazowej Osoba
     // (dziedziczenie)
     private int nrUcznia;
@@ -44,5 +44,10 @@ public class Uczen extends Osoba {
                 "Imie: " + imie +
                 " Wiek: " + getWiek() +
                 " nrUcznia: " + nrUcznia;
+    }
+
+    @Override
+    public void wykonajDyzur() {
+        System.out.println("Ścieru ścieru");
     }
 }
